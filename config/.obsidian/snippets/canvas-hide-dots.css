@@ -1,0 +1,4 @@
+/* Hide Canvas background dots */
+svg.canvas-background {
+    display: none !important;
+}

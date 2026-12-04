@@ -110,3 +110,4 @@ PROMPT="%{${COLOR_TIME}%}%*%{${RESET}%} %{${COLOR_USER}%}%n%{${RESET}%} %{${COLO
 bindkey '^K' up-line-or-history
 bindkey '^J' down-line-or-history
 bindkey '^A' beginning-of-line
+export PATH="/Library/TeX/texbin:$PATH"
