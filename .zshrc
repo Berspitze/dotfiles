@@ -111,3 +111,4 @@ bindkey '^K' up-line-or-history
 bindkey '^J' down-line-or-history
 bindkey '^A' beginning-of-line
 export PATH="/Library/TeX/texbin:$PATH"
+export PATH="$PATH:/Users/bearn/.dotnet/tools"
