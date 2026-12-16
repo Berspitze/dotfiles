@@ -3,7 +3,9 @@ return {
     ft = { "fsharp", "fsharp_project" },
 
     config = function()
-        -- Show tooltips when cursor stops moving
+        -- Ionide automatically enables its native LSP config.
+        -- No manual fsautocomplete configuration is necessary.
+
         vim.api.nvim_create_autocmd("CursorHold", {
             pattern = { "*.fs", "*.fsi", "*.fsx" },
             callback = function()
@@ -11,7 +13,7 @@ return {
             end,
         })
 
-        -- Format on save, not every CursorHold
+
         vim.api.nvim_create_autocmd("BufWritePre", {
             pattern = { "*.fs", "*.fsi", "*.fsx" },
             callback = function()

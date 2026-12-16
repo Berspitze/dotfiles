@@ -17,7 +17,7 @@ return {
             "json",
             "yaml",
             "wgsl",
-            "fsharp",
+			"fsharp",
         }
 		local installed = require("nvim-treesitter.config").get_installed()
 		local to_install = vim.iter(ensure_installed)
@@ -30,7 +30,9 @@ return {
 		vim.api.nvim_create_autocmd("FileType", {
 			callback = function()
 				pcall(vim.treesitter.start) -- enable highlighting
-				vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+				if vim.bo.filetype ~= "fsharp" then
+					vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+				end
 			end,
 		})
 	end,

@@ -74,6 +74,7 @@ alias dtwt='npx twt-dl-cli@latest'
 alias wgetpage='wget --mirror --convert-links --adjust-extension --page-requisites --no-parent'
 alias glow='glow -p'
 alias yt-mp4='yt-dlp -f "bv*[ext=mp4]+ba[ext=m4a]/b[ext=mp4]" --merge-output-format mp4'
+alias yt-music='yt-dlp -x --audio-format opus -o "%(title)s - %(channel)s.%(ext)s" "$1"'
 
 # -- Git Prompt --
 autoload -Uz vcs_info
