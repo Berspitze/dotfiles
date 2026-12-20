@@ -113,3 +113,7 @@ bindkey '^J' down-line-or-history
 bindkey '^A' beginning-of-line
 export PATH="/Library/TeX/texbin:$PATH"
 export PATH="$PATH:/Users/bearn/.dotnet/tools"
+export FFMPEG_DIR=/opt/homebrew/opt/ffmpeg@7
+export PKG_CONFIG_PATH=/lib/pkgconfig
+
+export PATH="/opt/homebrew/bin:$PATH"

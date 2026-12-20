@@ -49,10 +49,10 @@ run = ["layout floating"]
 [gaps]
 inner.horizontal = 8
 inner.vertical = 8
-outer.left = 8
+outer.left = 100
 outer.right = 8
 outer.top = 8
-outer.bottom = 8
+outer.bottom = 80
 
 # ----- Keyboard Bindings -----
 [mode.main.binding]
