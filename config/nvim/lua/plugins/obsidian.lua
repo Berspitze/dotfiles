@@ -6,7 +6,7 @@ return {
 		workspaces = {
 			{
 				name = "personal",
-				path = "~/Documents/Obsidian Vault/personal/",
+				path = "~/Documents/Obsidian/Personal/",
 			},
 			-- {
 			-- 	name = "work",

@@ -1,32 +1,19 @@
 #!/usr/bin/env bash
+
 set -euo pipefail
 
-DOTFILES="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+DOTFILES="$HOME/Documents/dotfiles/config"
 CONFIG="$HOME/.config"
-
 mkdir -p "$CONFIG"
 
-link_config() {
-    local name="$1"
-    local source="$DOTFILES/$name"
-    local target="$CONFIG/$name"
-
-    if [[ -L "$target" && "$(readlink "$target")" == "$source" ]]; then
-        echo "  [skip] $name"
-        return
-    fi
-
-    if [[ -e "$target" || -L "$target" ]]; then
-        echo "  [backup] $target"
-        mv "$target" "$target.bak"
-    fi
-
-    ln -s "$source" "$target"
-    echo "  [link] $name"
-}
-
-echo "Linking .config files..."
-
-for name in aerospace alacritty git gitui mpd nvim rmpc tmux; do
-    link_config "$name"
-done
+ln -s $HOME/Documents/dotfiles/config/aerospace $HOME/.config
+ln -s $HOME/Documents/dotfiles/config/alacritty $HOME/.config
+ln -s $HOME/Documents/dotfiles/config/git $HOME/.config
+ln -s $HOME/Documents/dotfiles/config/gitui $HOME/.config
+ln -s $HOME/Documents/dotfiles/config/mpd $HOME/.config
+ln -s $HOME/Documents/dotfiles/config/nvim $HOME/.config
+ln -s $HOME/Documents/dotfiles/config/rmpc $HOME/.config
+ln -s $HOME/Documents/dotfiles/config/tmux $HOME/.config
+ln -s $HOME/Documents/dotfiles/config/ghostty $HOME/.config
+ln -s $HOME/Documents/dotfiles/.zshrc $HOME/
+ln -s $HOME/Documents/dotfiles/.zprofile $HOME/

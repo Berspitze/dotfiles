@@ -1,0 +1,69 @@
+
+# ==========================================
+# Ghostty Configuration
+# ==========================================
+
+# Font
+font-family = JetBrainsMono Nerd Font
+font-size = 14
+font-thicken = true
+
+# Theme
+theme = Catppuccin Mocha
+
+# Window
+window-padding-x = 8
+window-padding-y = 8
+window-padding-balance = true
+window-decoration = true
+window-save-state = always
+
+# Background
+background-opacity = 0.95
+background-blur = 20
+
+# Cursor
+cursor-style = block
+cursor-style-blink = false
+
+# Shell
+shell-integration = detect
+copy-on-select = clipboard
+
+# Clipboard
+clipboard-read = allow
+clipboard-write = allow
+
+# Behavior
+confirm-close-surface = false
+quit-after-last-window-closed = true
+mouse-hide-while-typing = true
+
+# macOS
+macos-option-as-alt = left
+macos-titlebar-style = native
+
+# Keybindings
+keybind = ctrl+shift+v=paste_from_clipboard
+keybind = ctrl+shift+c=copy_to_clipboard
+keybind = ctrl+shift+plus=increase_font_size:1
+keybind = ctrl+shift+minus=decrease_font_size:1
+keybind = ctrl+shift+0=reset_font_size
+
+# Windows
+keybind = super+n=new_window
+keybind = super+t=new_tab
+keybind = super+w=close_surface
+keybind = super+shift+w=close_window
+
+# Tabs
+keybind = super+1=goto_tab:1
+keybind = super+2=goto_tab:2
+keybind = super+3=goto_tab:3
+keybind = super+4=goto_tab:4
+keybind = super+5=goto_tab:5
+keybind = super+6=goto_tab:6
+keybind = super+7=goto_tab:7
+keybind = super+8=goto_tab:8
+keybind = super+9=goto_tab:9
+

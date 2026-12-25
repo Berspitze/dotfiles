@@ -41,18 +41,18 @@ run = 'layout floating'
 if.app-id = 'com.apple.MobileSMS'
 run = 'layout floating'
 
-[[on-window-detected]]
-if.app-name-regex-substring = "app"
-run = ["layout floating"]
+# [[on-window-detected]]
+# if.app-name-regex-substring = "app"
+# run = ["layout floating"]
 
 # Gaps
 [gaps]
 inner.horizontal = 8
 inner.vertical = 8
-outer.left = 100
+outer.left = 8
 outer.right = 8
 outer.top = 8
-outer.bottom = 80
+outer.bottom = 8
 
 # ----- Keyboard Bindings -----
 [mode.main.binding]

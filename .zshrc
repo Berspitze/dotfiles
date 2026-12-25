@@ -6,8 +6,7 @@ export PAGER="less"
 export LESS="-R"
 
 # -- Completion --
-# Docker CLI completions
-fpath=("$HOME/.docker/completions" $fpath)
+fpath=("$HOME/.docker/completions" $fpath) # Docker CLI completions
 
 autoload -Uz compinit
 compinit -d "$HOME/.cache/zsh/zcompdump"
@@ -26,8 +25,7 @@ SAVEHIST=5000
 HISTFILE="$HOME/.zsh_history"
 
 # -- PATH --
-# Keep PATH entries unique
-typeset -U path PATH
+typeset -U path PATH # Keep PATH entries unique
 
 # Homebrew environment
 eval "$(/opt/homebrew/bin/brew shellenv)"
@@ -50,11 +48,6 @@ if command -v pyenv >/dev/null 2>&1; then
   eval "$(pyenv init - zsh)"
 fi
 
-# -- Java / Scala --
-# export JAVA_HOME="/opt/homebrew/opt/openjdk/libexec/openjdk.jdk/Contents/Home"
-export JAVA_HOME=$(/usr/libexec/java_home -v 21)
-export PATH="$JAVA_HOME/bin:$PATH"
-
 # -- macOS / Build Tools --
 export LDFLAGS="-L/opt/homebrew/lib"
 export CPPFLAGS="-I/opt/homebrew/include"
@@ -66,13 +59,11 @@ export SQLITE_HISTORY="$HOME/.cache/sqlite/history"
 
 # -- Aliases --
 alias ls='ls -G --color=auto'
-# alias ll='ls -lah'
 alias grep='grep --color=auto'
-
+alias glow='glow -p'
 alias rmusic='yt-dlp -f "bestaudio" --extract-audio --audio-format flac --audio-quality 0 -P "$HOME/Music/mpd/"'
 alias dtwt='npx twt-dl-cli@latest'
 alias wgetpage='wget --mirror --convert-links --adjust-extension --page-requisites --no-parent'
-alias glow='glow -p'
 alias yt-mp4='yt-dlp -f "bv*[ext=mp4]+ba[ext=m4a]/b[ext=mp4]" --merge-output-format mp4'
 alias yt-music='yt-dlp -x --audio-format opus -o "%(title)s - %(channel)s.%(ext)s" "$1"'
 
@@ -108,12 +99,6 @@ RESET=$'\e[0m'
 PROMPT="%{${COLOR_TIME}%}%*%{${RESET}%} %{${COLOR_USER}%}%n%{${RESET}%} %{${COLOR_PATH}%}%1~%{${RESET}%} %{${COLOR_VCS}%}\${vcs_info_msg_0_}%{${RESET}%}$ "
 
 # -- Keybindings --
-bindkey '^K' up-line-or-history
-bindkey '^J' down-line-or-history
+# bindkey '^K' up-line-or-history
+# bindkey '^J' down-line-or-history
 bindkey '^A' beginning-of-line
-export PATH="/Library/TeX/texbin:$PATH"
-export PATH="$PATH:/Users/bearn/.dotnet/tools"
-export FFMPEG_DIR=/opt/homebrew/opt/ffmpeg@7
-export PKG_CONFIG_PATH=/lib/pkgconfig
-
-export PATH="/opt/homebrew/bin:$PATH"
