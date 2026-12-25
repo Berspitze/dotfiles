@@ -58,6 +58,7 @@ export LESSHISTFILE="$HOME/.cache/less/history"
 export SQLITE_HISTORY="$HOME/.cache/sqlite/history"
 
 # -- Aliases --
+alias nv='nvim'
 alias ls='ls -G --color=auto'
 alias grep='grep --color=auto'
 alias glow='glow -p'
